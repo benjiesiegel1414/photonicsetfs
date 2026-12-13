@@ -67,7 +67,7 @@ const live=(f,k,fm)=>`<span data-live="${f.ticker}:${k}">${fm(f[k])}</span>`;
 const tlink=f=>`<a href="/etf/${f.slug}">$${f.ticker}</a>`;
 
 /* ---------- layout ---------- */
-const NETWORK=[["TopETFs","topetfs.com"],["TopDividendETFs","topdividendetfs.com"],["TopDividendETFsPRO","topdividendetfspro.com"],["WeeklyETFs","weeklyetfs.com"],["MonthlyETFs","monthlyetfs.com"],["GrowthETFs","growthetfs.com"],["ETFTotalReturns","etftotalreturns.com"],["TopDividendTools","topdividendtools.com"],["DividendProjection","dividendprojection.com"]];
+const NETWORK=[["TopETFs","topetfs.com"],["TopDividendETFs","topdividendetfs.com"],["TopDividendETFsPRO","topdividendetfspro.com"],["WeeklyETFs","weeklyetfs.com"],["MonthlyETFs","monthlyetfs.com"],["GrowthETFs","growthetfs.com"],["ETFTotalReturns","etftotalreturns.com"],["TopDividendTools","topdividendtools.com"],["DividendProjection","dividendprojection.com"],["EverythingETFs","everythingetfs.com"]];
 const NAV=[["Top ETFs","/#rankings"],["Compare","/compare/"],["Guides","/blog"],["About","/about"],["Advertise","/advertise"]];
 const OG=SITE+"/photonics.png";
 function head({title,desc,canonical,type="website",ld,faq,extra=""}){
