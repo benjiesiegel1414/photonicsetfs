@@ -444,5 +444,7 @@ out["robots.txt"]=`User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`;
 out["CNAME"]="photonicsetfs.com\n";
 out[".nojekyll"]="";
 out["favicon.svg"]=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#7B2FF7"/><stop offset=".35" stop-color="#2B6BFF"/><stop offset=".55" stop-color="#00D4E8"/><stop offset=".75" stop-color="#38E08A"/><stop offset="1" stop-color="#FF3B4E"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="#05070E"/><circle cx="16" cy="16" r="10" fill="url(#g)"/><circle cx="16" cy="16" r="5.5" fill="#05070E"/></svg>`;
+// The advertise page is a standalone media kit kept in scripts/advertise-page.html (same layout on every site in the network).
+{const ap=path.join(ROOT,"scripts","advertise-page.html");if(fs.existsSync(ap))out["advertise.html"]=fs.readFileSync(ap,"utf8");}
 for(const [f,c] of Object.entries(out)){const p=path.join(ROOT,f);fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,c);}
 console.log(`Built ${Object.keys(out).length} files: ${FUNDS.length} funds, ${PAIRS.length} comparisons, ${ARTICLES.length} guides.`);
